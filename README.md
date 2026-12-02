@@ -14,29 +14,31 @@
  2.	Select the plane for sketching. 
  3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
  
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
+ <img width="260" height="455" alt="Screenshot 2026-10-07 195833" src="https://github.com/user-attachments/assets/85e74a75-6fd8-4a9a-9629-00b0cd5e4211" />
+
  4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
  
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
+<img width="190" height="278" alt="Screenshot 2026-10-07 200257" src="https://github.com/user-attachments/assets/638058e1-b23d-45e2-a7eb-c06466ae1525" />
+
  
  5.	Use inspect feature to measure the dimensions of sketch.
  
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
+ <img width="301" height="495" alt="Screenshot 2026-11-11 202914" src="https://github.com/user-attachments/assets/70dcb6e4-19e5-4803-8a00-bd4b179b9f81" />
+
  
  6.	After finishing the sketch use finish sketch option to finalize the sketch.
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
+<img width="256" height="155" alt="Screenshot 2026-11-11 202956" src="https://github.com/user-attachments/assets/f8c141a8-602d-45e2-a61f-4862acd3e4cf" />
+
  7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
- 
+<img width="335" height="332" alt="Screenshot 2026-11-11 203114" src="https://github.com/user-attachments/assets/d39d4323-c952-4efa-9e77-f81f717c3bf9" />
+
  
  ## SKETCH
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
  
- 
+ <img width="1075" height="748" alt="Screenshot 2026-10-08 094021" src="https://github.com/user-attachments/assets/9c803e4d-cf08-4240-9897-5863b2d83e05" />
+
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
